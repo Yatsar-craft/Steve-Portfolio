@@ -1,0 +1,43 @@
+.navbar {
+    background-color: #050000;
+    padding-bottom: 1px;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    height: 100vh;
+    padding: 60px 9% 0;
+    color: #fff;
+}
+
+.about-info h1 {
+    font-size: 40px;
+}
+
+.about-info h2 {
+    display: inline-block;
+    font-size: 20px;
+}
+
+.about-info h3 {
+    display: inline-block;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.about-info p {
+    font-size: 15px;
+    margin: 10px 0 25px;
+}
+
+.about-info ul {
+    padding-left: 15px;
+    font-size: 15px;
+    list-style: square;
+}
+
+.about-info ul li {
+    margin: 5px;
+}
