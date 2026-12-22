@@ -87,3 +87,101 @@
     text-align: center;
 }
 
+
+
+/* Responsive layout for the About section on the homepage */
+#about {
+    min-height: 100vh;
+    height: auto;
+    gap: clamp(30px, 7vw, 200px);
+    padding-top: 100px;
+    padding-bottom: 70px;
+}
+
+#about .home-img2 {
+    flex: 0 1 38%;
+    min-width: 0;
+}
+
+#about .about-info {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+#about .home-img2 .img-box2 {
+    width: min(28vw, 350px);
+    height: min(42vw, 520px);
+    min-width: 210px;
+    min-height: 300px;
+}
+
+#about .home-img2 .img-box2::before,
+#about .home-img2 .img-box2::after {
+    width: 150%;
+    height: 150%;
+}
+
+#about .about-info p {
+    text-align: left;
+    line-height: 1.7;
+}
+
+#about .about-info ul {
+    padding-left: 20px;
+    line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+    #about {
+        padding: 100px 6% 55px;
+        gap: 35px;
+    }
+
+    #about .home-img2 .img-box2 {
+        width: min(32vw, 280px);
+        height: min(48vw, 420px);
+        min-width: 180px;
+        min-height: 260px;
+    }
+}
+
+@media (max-width: 650px) {
+    #about {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 65px 7% 55px;
+        gap: 30px;
+    }
+
+    #about .home-img2 {
+        width: 100%;
+    }
+
+    #about .home-img2 h1 {
+        font-size: 38px;
+        margin-bottom: 16px;
+    }
+
+    #about .home-img2 .img-box2 {
+        width: min(68vw, 280px);
+        height: min(95vw, 390px);
+        min-width: 0;
+        min-height: 0;
+        margin: 0 auto;
+    }
+
+    #about .about-info p {
+        text-align: left;
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    #about .about-info h3 {
+        font-size: 19px;
+    }
+
+    #about .about-info ul {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+}

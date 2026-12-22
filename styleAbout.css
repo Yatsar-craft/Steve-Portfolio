@@ -41,3 +41,92 @@
 .about-info ul li {
     margin: 5px;
 }
+
+/* Responsive layout for the standalone About page */
+.about {
+    min-height: 100vh;
+    height: auto;
+    gap: clamp(30px, 7vw, 100px);
+    padding-top: 120px;
+    padding-bottom: 60px;
+}
+
+.about-info {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.about-info h1 {
+    font-size: clamp(32px, 4vw, 48px);
+}
+
+.about-info p,
+.about-info ul {
+    line-height: 1.7;
+}
+
+.about .home-img {
+    flex: 0 1 38%;
+    min-width: 0;
+}
+
+.about .home-img .img-box {
+    width: min(32vw, 390px);
+    height: min(32vw, 390px);
+    min-width: 220px;
+    min-height: 220px;
+}
+
+.about .home-img .img-box::before,
+.about .home-img .img-box::after {
+    width: 150%;
+    height: 150%;
+}
+
+@media (max-width: 900px) {
+    .about {
+        padding: 125px 6% 55px;
+        gap: 35px;
+    }
+
+    .about .home-img .img-box {
+        width: min(34vw, 300px);
+        height: min(34vw, 300px);
+        min-width: 190px;
+        min-height: 190px;
+    }
+}
+
+@media (max-width: 650px) {
+    .about {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 165px 7% 55px;
+        gap: 28px;
+    }
+
+    .about-info {
+        width: 100%;
+    }
+
+    .about-info h1 {
+        font-size: 34px;
+    }
+
+    .about-info p,
+    .about-info ul {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .about .home-img {
+        align-self: center;
+    }
+
+    .about .home-img .img-box {
+        width: min(62vw, 245px);
+        height: min(62vw, 245px);
+        min-width: 0;
+        min-height: 0;
+    }
+}
